@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  scroll-behavior: smooth;
+}
+
+html {
+  background-color: #0b0d10;
+}
+
+body {
+  @apply bg-base-bg text-ink-primary font-sans antialiased;
+}
+
+::selection {
+  background-color: #4fd1c5;
+  color: #0b0d10;
+}
+
+/* visible keyboard focus */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #4fd1c5;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.section-label {
+  @apply font-mono text-xs uppercase tracking-[0.25em] text-signal-pass;
+}
+
+.card-border {
+  border: 1px solid #242a32;
+}
+
+.bg-dot-grid {
+  background-image: radial-gradient(#242a32 1px, transparent 1px);
+  background-size: 22px 22px;
+}
